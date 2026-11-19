@@ -37,11 +37,11 @@
                 {'qrcode_url': 'voucher_page_files/qrcodes/M070111584932.png', 'number': 'M070111584932'},
             ]
         },
-        'NTW582942': {
-            'participant_name': '',
-            'duration_hours': 48,
+        'MJB813379': {
+            'participant_name': 'LEI XINTING',
+            'duration_hours': 24,
             'vouchers': [
-                {'qrcode_url': 'voucher_page_files/qrcodes/M050211209908.png', 'number': 'M050211209908'},
+                {'qrcode_url': 'voucher_page_files/qrcodes/M110213015008.png', 'number': 'M110213015008'},
             ]
         },
         'FYE462372': {
