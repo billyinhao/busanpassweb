@@ -39,7 +39,7 @@
         },
         'MJB813379': {
             'participant_name': 'LEI XINTING',
-            'duration_hours': 24,
+            'duration_hours': 48,
             'vouchers': [
                 {'qrcode_url': 'voucher_page_files/qrcodes/M110213015008.png', 'number': 'M110213015008'},
             ]
