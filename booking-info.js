@@ -21,10 +21,10 @@
             ]
         },
         'QCG010317': {
-            'participant_name': '',
+            'participant_name': 'ZHANG XIYIN',
             'duration_hours': 24,
             'vouchers': [
-                {'qrcode_url': 'voucher_page_files/qrcodes/M050111300830.png', 'number': 'M050111300830'},
+                {'qrcode_url': 'voucher_page_files/qrcodes/M060111406538.png', 'number': 'M060111406538'},
             ]
         },
         'CCZ056789': {
