@@ -54,6 +54,13 @@
                 {'qrcode_url': 'voucher_page_files/qrcodes/M060111406550.png', 'number': 'M060111406550'},
             ]
         },
+        'YZC477281': {
+            'participant_name': 'YANG RANBING',
+            'duration_hours': 3,
+            'vouchers': [
+                {'qrcode_url': 'voucher_page_files/qrcodes/M111313028390.png', 'number': 'M111313028390'},
+            ]
+        },
     };
 
     function setDeepLinkForElement(el) {
@@ -124,6 +131,22 @@
         if (bookingsButton && bookingsButton.href) {
             bookingsButton.href = bookingsButton.href + '?booking_no=' + bookingNo;
         }
+        // bookings page
+        const bookingCardDetail = root.querySelector('div.booking-card-detail_desc');
+        if (bookingCardDetail) {
+            switch (duration_hours) {
+                case 3:
+                    bookingCardDetail.querySelector('p:nth-child(1)').innerHTML = '电子通行证 · BIG 3（3个景点）';
+                    break;
+                case 5:
+                    bookingCardDetail.querySelector('p:nth-child(1)').innerHTML = '电子通行证 · BIG 5（5个景点）';
+                    break;
+                default:
+                    bookingCardDetail.querySelector('p:nth-child(1)').innerHTML = '电子通行证 · ' + duration_hours + '小时';
+            }
+            bookingCardDetail.querySelector('p:nth-child(3)').innerHTML = '票卡 * ' + voucher_count;
+        }
+        // booking detail page
         const bookingHeader = root.querySelector('span.header-title-box__text');
         if (bookingHeader && bookingHeader.innerHTML) {
             bookingHeader.innerHTML = '订单编号：' + bookingNo;
@@ -136,26 +159,49 @@
         if (bookingValidity) {
             bookingValidity.querySelector('li').innerHTML = '有效期为2026年' + BOOKING_DATE + ' 00:00至2027年' + BOOKING_DATE + ' 00:00';
         }
-        const bookingCardDetail = root.querySelector('div.booking-card-detail_desc');
-        if (bookingCardDetail) {
-            bookingCardDetail.querySelector('p:nth-child(1)').innerHTML = '电子通行证 · ' + duration_hours + '小时';
-            bookingCardDetail.querySelector('p:nth-child(3)').innerHTML = '票卡 * ' + voucher_count;
-        }
         const packageBox = root.querySelector('span.package-box__value');
         if (packageBox && packageBox.innerHTML) {
-            packageBox.innerHTML = '電子通行證 ·' + duration_hours + '時';
-        }
-        const packageName = root.querySelector('p.voucher_title__pkg_name');
-        if (packageName && packageName.innerHTML) {
-            packageName.innerHTML = '電子通行證 · ' + duration_hours + '小時';
-        }
-        const packageNameEn = root.querySelector('p.voucher_title__pkg_name_en');
-        if (packageNameEn && packageNameEn.innerHTML) {
-            packageNameEn.innerHTML = 'Mobile Pass · ' + duration_hours + '-Hour';
+            switch (duration_hours) {
+                case 3:
+                    packageBox.innerHTML = '電子通行證 · BIG 3（3個景點）';
+                    break;
+                case 5:
+                    packageBox.innerHTML = '電子通行證 · BIG 5（5個景點）';
+                    break;
+                default:
+                    packageBox.innerHTML = '電子通行證 ·' + duration_hours + '小時';
+            }
         }
         const textListBox = root.querySelector('p.text-list-box__value.color-text-primary > span');
         if (textListBox && textListBox.innerHTML) {
             textListBox.innerHTML = voucher_count + ' x 票卡';
+        }
+        // voucher page
+        const packageName = root.querySelector('p.voucher_title__pkg_name');
+        if (packageName && packageName.innerHTML) {
+            switch (duration_hours) {
+                case 3:
+                    packageName.innerHTML = '電子通行證 · BIG 3（3個景點）';
+                    break;
+                case 5:
+                    packageName.innerHTML = '電子通行證 · BIG 5（5個景點）';
+                    break;
+                default:
+                    packageName.innerHTML = '電子通行證 · ' + duration_hours + '小時';
+            }
+        }
+        const packageNameEn = root.querySelector('p.voucher_title__pkg_name_en');
+        if (packageNameEn && packageNameEn.innerHTML) {
+            switch (duration_hours) {
+                case 3:
+                    packageNameEn.innerHTML = 'Mobile Pass · BIG 3 (3 Attractions)';
+                    break;
+                case 5:
+                    packageNameEn.innerHTML = 'Mobile Pass · BIG 5 (5 Attractions)';
+                    break;
+                default:
+                    packageNameEn.innerHTML = 'Mobile Pass · ' + duration_hours + '-Hour';
+            }
         }
         let candidates = root.querySelectorAll('div.voucher_title_text');
         candidates.forEach(function (el) {
