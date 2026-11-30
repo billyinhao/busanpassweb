@@ -5,7 +5,7 @@
     const BOOKING_DATE = '8月18日';
     // const DURATION_HOURS = 48;
     const VOUCHER_INFO = {
-        'ECW723599': {
+        'GRJ592173': {
             'participant_name': 'WEN MUZI',
             'duration_hours': 24,
             'vouchers': [
