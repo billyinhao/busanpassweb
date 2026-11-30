@@ -6,11 +6,11 @@
     // const DURATION_HOURS = 48;
     const VOUCHER_INFO = {
         'ECW723599': {
-            'participant_name': '',
-            'duration_hours': 48,
+            'participant_name': 'WEN MUZI',
+            'duration_hours': 24,
             'vouchers': [
-                {'qrcode_url': 'voucher_page_files/qrcodes/M040211139730.png', 'number': 'M040211139730'},
-                {'qrcode_url': 'voucher_page_files/qrcodes/M040211139740.png', 'number': 'M040211139740'},
+                {'qrcode_url': 'voucher_page_files/qrcodes/M110113039602.png', 'number': 'M110113039602'},
+                {'qrcode_url': 'voucher_page_files/qrcodes/M110113039604.png', 'number': 'M110113039604'},
             ]
         },
         'GVS871151': {
