@@ -13,11 +13,12 @@
                 {'qrcode_url': 'voucher_page_files/qrcodes/M110113039604.png', 'number': 'M110113039604'},
             ]
         },
-        'GVS871151': {
-            'participant_name': 'LI XUETAO',
+        'ARP297181': {
+            'participant_name': 'LI QINGYAN',
             'duration_hours': 24,
             'vouchers': [
-                {'qrcode_url': 'voucher_page_files/qrcodes/M060111406536.png', 'number': 'M060111406536'},
+                {'qrcode_url': 'voucher_page_files/qrcodes/M110113039644.png', 'number': 'M110113039644'},
+                {'qrcode_url': 'voucher_page_files/qrcodes/M110113039646.png', 'number': 'M110113039646'},
             ]
         },
         'QCG010317': {
