@@ -55,11 +55,12 @@
                 {'qrcode_url': 'voucher_page_files/qrcodes/M060111406550.png', 'number': 'M060111406550'},
             ]
         },
-        'YZC477281': {
-            'participant_name': 'YANG RANBING',
+        'MUV063416': {
+            'participant_name': 'LIU MENGYU',
             'duration_hours': 3,
             'vouchers': [
-                {'qrcode_url': 'voucher_page_files/qrcodes/M111313028390.png', 'number': 'M111313028390'},
+                {'qrcode_url': 'voucher_page_files/qrcodes/M121313042086.png', 'number': 'M121313042086'},
+                {'qrcode_url': 'voucher_page_files/qrcodes/M121313042088.png', 'number': 'M121313042088'},
             ]
         },
     };
